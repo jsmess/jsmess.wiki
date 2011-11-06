@@ -3,6 +3,7 @@
 Compilation Instructions, such as they are at the moment:
 
  * Get [Emscripten](https://github.com/kripken/emscripten) and follow the [getting started](https://github.com/kripken/emscripten/wiki/Getting-started) directions.
+    * get llvm and clang SVN rev 139974 (per azakai|2)
     * Build llvm+clang with `configure --enable-optimized --disable-assertions` to make a non-debug compiler, otherwise it will take nigh on forever to compile MESS/MAME.
     * Build v8 by doing `scons d8` - using console=readline (or possibly snapshot=on or visibility=default) seems to break emscripten's compilation ability
     * (currently not using spidermonkey at all)
