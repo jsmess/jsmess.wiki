@@ -18,3 +18,4 @@ CC=/Users/devesine/Source/personal/jsmess/emscripten/tools/emmaken.py
 ~~~~
 
  * After you have started compiling MESS and run into an error regarding lli, copy the tools from the clean native compilation into the emscripten directory - for example, `cp ../mess-orig/obj/osdmini/messtiny64/build/* obj/osdmini/messtiny/build/` if you are building with `make TARGET=mess SUBTARGET=tiny`
+ * full recompile commands that I'm using: `make clean; find . -name \*.a.bc -o -name \*.o -delete; make clean; make TARGET=mess SUBTARGET=tiny;   cp ../mess-orig/obj/osdmini/messtiny64/build/* obj/osdmini/messtiny/build/; make TARGET=mess SUBTARGET=tiny`
