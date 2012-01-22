@@ -11,10 +11,10 @@ Compilation Instructions, such as they are at the moment:
  * Change the makefile to point to your copy of emscripten:
 
 ~~~~
-AR=/Users/devesine/Source/personal/jsmess/emscripten/tools/emmaken.py 
-CXX=/Users/devesine/Source/personal/jsmess/emscripten/tools/emmakenxx.py 
-LD=/Users/devesine/Source/personal/jsmess/emscripten/tools/emmakenxx.py 
-CC=/Users/devesine/Source/personal/jsmess/emscripten/tools/emmaken.py
+AR=/Users/devesine/Source/personal/jsmess/emscripten/emar
+CXX=/Users/devesine/Source/personal/jsmess/emscripten/emc++
+LD=/Users/devesine/Source/personal/jsmess/emscripten/emld
+CC=/Users/devesine/Source/personal/jsmess/emscripten/emcc
 ~~~~
 
  * After you have started compiling MESS and run into an error regarding lli, copy the tools from the clean native compilation into the emscripten directory - for example, `cp ../mess-orig/obj/osdmini/messtiny64/build/* obj/osdmini/messtiny/build/` if you are building with `make TARGET=mess SUBTARGET=tiny`
