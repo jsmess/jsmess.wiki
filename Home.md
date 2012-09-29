@@ -1,9 +1,10 @@
 Useful pages:
-* [Prerequisites and Dependencies](Prerequisites-and-Dependencies)
-* [Building](building)
-* [Status of JSMESS](status)
+* [Prerequisites and Dependencies](wiki/Prerequisites-and-Dependencies)
+* [Building](wiki/building)
+* [Status of JSMESS](wiki/status)
 
 Development Information
 -----------------------
-* [Add a new MESS system to the Makefile](Adding-a-New-System)
-* [Creating an HTML template](template-guide)
+* [Add a new MESS system to the Makefile](wiki/Adding-a-New-System)
+* [Creating an HTML template](wiki/template-guide)
+* [Who's who](wiki/Who's-who)
