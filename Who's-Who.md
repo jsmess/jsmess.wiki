@@ -5,6 +5,7 @@
 <tr><td>Justin Kerk</td><td>DopefishJustin</td><td>DFJustin</td><td>Familiar with MESS</td></tr>
 <tr><td>Igal Alkon</td><td>alkavan</td><td>alkavan</td><td></td></tr>
 <tr><td></td><td>azakai|2</td><td></td><td>emscripten dev</td></tr>
+<tr><td>John Vilk</td><td>Nintendud</td><td>jvilk</td><td></td></tr>
 
 </table>
 
