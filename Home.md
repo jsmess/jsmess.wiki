@@ -2,6 +2,7 @@ Useful pages:
 * [Prerequisites and Dependencies](wiki/Prerequisites-and-Dependencies)
 * [Building](wiki/building)
 * [Status of JSMESS](wiki/status)
+* [Git Branch Info](wiki/git-care-and-feeding)
 
 Development Information
 -----------------------
