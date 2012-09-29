@@ -1,4 +1,4 @@
-So, you want to build JSMESS? First, make sure you check out the Prerequisites and Dependencies page.
+So, you want to build JSMESS? First, make sure you check out the [Prerequisites and Dependencies](Prerequisites-and-Dependencies) page.
 
 Build Variables
 ---------------
