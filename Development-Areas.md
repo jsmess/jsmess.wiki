@@ -1,5 +1,7 @@
 Want to contribute to JSMESS? Here are some general areas that we would appreciate help with.
 
+Also, be sure to drop into the IRC channel [#jsmess@irc.efnet.org](irc://irc.efnet.org/jsmess) to chat with us!
+
 SDL Support in Emscripten
 -------------------------
 We currently instruct MESS to use SDL 1.2 to write things to the browser window. Newer versions of MESS use SDL 1.3/2.0. Emscripten currently only supports a subset of these libraries, and apparently these functions are not well tested ([see their ``library_sdl.js`` file](https://github.com/kripken/emscripten/blob/master/src/library_sdl.js)).
