@@ -6,6 +6,7 @@ Useful pages:
 
 Development Information
 -----------------------
+* [Development Areas](wiki/Development-Areas)
 * [Add a new MESS system to the Makefile](wiki/Adding-a-New-System)
 * [Creating an HTML template](wiki/template-guide)
 * [Who's who](wiki/Who's-who)
