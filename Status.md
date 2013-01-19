@@ -40,6 +40,12 @@ System Status
     <td></td>
   </tr>
   <tr>
+    <td>Colecovision</td>
+    <td>Works</td>
+    <td><a href="http://nintendud.net/jsmess/coleco/">Link</a></td>
+    <td></td>
+  </tr>
+  <tr>
     <td>IBM5150</td>
     <td>Compiles; doesn't work</td>
     <td><a href="http://nintendud.net/jsmess/ibm5150/">Link</a></td>
