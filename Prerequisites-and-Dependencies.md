@@ -63,7 +63,6 @@ In order to build the buildtools, MAME / MESS requires you to have the following
 
 System-specific Dependencies
 ============================
+Each system has a set of bios files that are required for it to function properly in MESS. You should place these files into the `bios` folder. Each system and system peripheral in MESS typically has a standardized zip file associated with it.
 
-ColecoVision
-------------
-For the ColecoVision, you need the BIOS. Place it into the ``bios`` directory with the filename ``coleco.zip``. We do not distribute this with JSMESS for legal reasons, but [you can probably find it on your own.](http://lmgtfy.com/?q=ColecoVision+BIOS)
+To figure out what a system needs, check out the file `make/systems/SYSTEMNAMEHERE.mak`. For example, here's where we specify the bios files that Atari 800 requires: https://github.com/jsmess/jsmess/blob/no_cothreads/make/systems/a800.mak#L6
