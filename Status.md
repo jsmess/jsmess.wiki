@@ -1,5 +1,7 @@
 This page document's JSMESS's status. What works? What doesn't? That kind of thing.
 
+System Status
+-------------
 <table>
   <tr>
     <th>System</th>
@@ -68,3 +70,7 @@ This page document's JSMESS's status. What works? What doesn't? That kind of thi
     <td>I couldn't find many things that worked in it (MESS issue). :(</td>
   </tr>
 </table>
+
+Emscripten Usage
+----------------
+[Due to an Emscripten bug](https://github.com/kripken/emscripten/issues/596), we are not using Emscripten's relooper algorithm yet. Once this works, it should provide us with a nice speedboost.
