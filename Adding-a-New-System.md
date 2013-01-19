@@ -1,7 +1,17 @@
+So, you want to add a new system to JSMESS? Here's some tips.
+
+Overview
+--------
 To add a new system to the JSMESS makefile, do the following:
-* Create a new sub-makefile for the system with the filename ``./make/systemname.mak``. Add any system-specific Makefile variables to this file (e.g. if your system needs a BIOS file, set the BIOS makefile variable in this file to some standardized filename). If your system needs nothing special, make it a blank file.
-* Create a template for the system in ``./templates/systemname``. [Check out this guide for information on how to make a template](template-guide).
-* Make a target for the system in the main JSMESS Makefile. It should be as easy as ``systemname: $(OBJ_DIR)/$(HTML_OUTPUT)``
+* Create a new sub-makefile for the system with the filename ``./make/systemname.mak``. At the minimum, this file needs a variable called `MESS_ARGS` that specifies the arguments to pass to MESS. Add any system-specific Makefile variables to this file (e.g. if your system needs a BIOS file, set the BIOS makefile variable in this file to some standardized filename). If your system needs nothing special, make it a blank file.
 * Create a SUBTARGET Makefile and driver list for MESS in ``./mess/src/mess`` with the name ``systemname.mak`` and ``systemname.lst``. Check out the existing ColecoVision files for more information.
 
-That should be it! Getting it to work, on the other hand...
+Creating the SUBTARGET Makefile
+-------------------------------
+Poke `Nintendud` on IRC, and he'll write this subsection up. It's been awhile...
+
+Testing
+-------
+Before you go building your system for the browser (and suffering through **long** compile times), try building it natively first with `make SYSTEM=yoursystemhere NATIVE_DEBUG=1`. This will produce a file (like `messyoursystemhere`) inside of the `mess` directory. You can run this directly from the command line. This is probably the best way for you to figure out the correct command line options to use in your template to load up a game.
+
+You may also find that the system simply does not work, or does not work correctly. MESS supports many systems, and not all of them work properly!
