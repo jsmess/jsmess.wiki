@@ -24,7 +24,7 @@ System Status
   <tr>
     <td>Atari 2600</td>
     <td>Works</td>
-    <td><a href="http://nintendud.net/jsmess/atari2600/">Link</a></td>
+    <td><a href="http://nintendud.net/jsmess/2013-01-19/atari2600/">Link</a></td>
     <td>Runs at about 5-10% speed.</td>
   </tr>
   <tr>
@@ -36,13 +36,13 @@ System Status
   <tr>
     <td>Channel F</td>
     <td>Works</td>
-    <td><a href="http://nintendud.net/jsmess/channelf/">Link</a></td>
+    <td><a href="http://nintendud.net/jsmess/2013-01-19/channelf/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>Colecovision</td>
     <td>Works</td>
-    <td><a href="http://nintendud.net/jsmess/coleco/">Link</a></td>
+    <td><a href="http://nintendud.net/jsmess/2013-01-19/colecovision/">Link</a></td>
     <td></td>
   </tr>
   <tr>
@@ -54,19 +54,19 @@ System Status
   <tr>
     <td>Odyssey 2</td>
     <td>Works</td>
-    <td><a href="http://nintendud.net/jsmess/odyssey2/">Link</a></td>
+    <td><a href="http://nintendud.net/jsmess/2013-01-19/odyssey2/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>Commodore PET 2001</td>
     <td>Does not work; displays array of green @ symbols</td>
-    <td><a href="http://nintendud.net/jsmess/pet2001/">Link</a></td>
+    <td><a href="http://nintendud.net/jsmess/2013-01-19/pet2001/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>TI-99/4</td>
     <td>Works</td>
-    <td><a href="http://nintendud.net/jsmess/ti99_4/household_budget_management">Link</a></td>
+    <td><a href="http://nintendud.net/jsmess/2013-01-19/ti99_4">Link</a></td>
     <td></td>
   </tr>
   <tr>
