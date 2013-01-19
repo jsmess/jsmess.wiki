@@ -4,6 +4,7 @@ Build Variables
 ---------------
 You can pass the following variables along to ``make``:
 * `SYSTEM`: Specifies the system you want to build. Check out the files in `make/systems` for the standardized system names.
+* `NATIVE_DEBUG`: Set this to `1` to build the given system natively (for your computer) rather than for the web browser. Useful for debugging new systems!
 
 Build Target
 ------------
