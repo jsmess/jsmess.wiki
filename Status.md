@@ -2,6 +2,8 @@ This page document's JSMESS's status. What works? What doesn't? That kind of thi
 
 System Status
 -------------
+This table should be a good indication of JSMESS's status. The "MESS Status" column specifies how well the system operates in MESS natively (not in the browser) on the version of MESS we are currently using for JSMESS.
+
 <table>
   <tr>
     <th>System</th>
