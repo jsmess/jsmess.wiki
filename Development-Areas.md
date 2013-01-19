@@ -26,4 +26,4 @@ Currently, I'm thinking that it would be nice if JSMESS existed as a jQuery modu
 
 Benchmark JSMESS
 ----------------
-Check out where JSMESS is being bottlenecked in the various browsers, and look into ways that Emscripten could improve generating code for that case (or ways that we could improve MESS!). This would involve comparing the LLVM bitcode source of the function with the code that Emscripten generates, figuring out where the source of slowness comes from, and coming up with a plan of action (or no plan of action, if it's just a heavy part of the codebase).
+Check out where JSMESS is being bottlenecked in the various browsers, and look into ways that Emscripten could improve generating code for that case (or ways that we could improve MESS!). This would involve comparing the C++ source, LLVM bitcode source, and the code that Emscripten generates, figuring out where the source of slowness comes from, and coming up with a plan of action (or no plan of action, if it's just a heavy part of the codebase).
