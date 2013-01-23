@@ -4,87 +4,147 @@ System Status
 -------------
 This table should be a good indication of JSMESS's status. The "MESS Status" column specifies how well the system operates in MESS natively (not in the browser) on the version of MESS we are currently using for JSMESS.
 
+Test results are from nintendud's computer, which is a 4 core Core i7-2600K clocked at 3.4GHz running Windows 8. It is likely that your performance will be constrained by your computer's clock speed, as JavaScript is single threaded.
+
+If you know of a recent web browser for Windows that uses Webkit's JavaScript engine, JavaScriptCore, please let me know! Safari for Windows was discontinued. :-(
+
 <table>
   <tr>
     <th>System</th>
-    <th>JSMESS Status</th>
     <th>MESS Status</th>
-    <th>Latest Demo</th>
+    <th>JSMESS Status</th>
+    <th colspan="4">Performance in Various Browsers</th>
+    <th>Demo</th>
     <th>Comments</th>
   </tr>
   <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th>Chrome</th>
+    <th>IE10</th>
+    <th>Firefox</th>
+    <th>Opera</th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
     <td>Atari 800</td>
-    <td>Compiles</td>
     <td></td>
+    <td>Compiles</td>
+    <td>N/A</td>
+    <td>N/A</td>
+    <td>N/A</td>
+    <td>N/A</td>
     <td><a href="http://nintendud.net/jsmess/a800/">Link</a></td>
     <td>Does not run. Also, apparently two of the required BIOS files do not have a good dump available.</td>
   </tr>
   <tr>
     <td>Apple 2C</td>
+    <td></td>
     <td>Makefile exists</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td>N/A</td>
     <td>Compilation difficulties. <a href="https://github.com/jsmess/jsmess/commit/15a7ebf29987c48ef7fe1441d8fc23b43c38c173">See this commit message for details.</a></td>
   </tr>
   <tr>
     <td>Atari 2600</td>
+    <td></td>
     <td>Works</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/atari2600/">Link</a></td>
     <td>Runs at about 5-10% speed.</td>
   </tr>
   <tr>
     <td>Commodore 64</td>
+    <td></td>
     <td>Compiles</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td>N/A</td>
     <td>Does not run properly.</td>
   </tr>
   <tr>
     <td>Channel F</td>
+    <td></td>
     <td>Works</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/channelf/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>Colecovision</td>
-    <td>Works</td>
-    <td></td>
+    <td>No sound</td>
+    <td>Matches MESS</td>
+    <td>65%</td>
+    <td>100%</td>
+    <td>70%</td>
+    <td>50%</td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/colecovision/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>IBM5150</td>
+    <td></td>
     <td>Compiles; doesn't work</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/ibm5150/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>Odyssey 2</td>
+    <td></td>
     <td>Works</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/odyssey2/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>Commodore PET 2001</td>
+    <td></td>
     <td>Does not work; displays array of green @ symbols</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/pet2001/">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>TI-99/4</td>
+    <td></td>
     <td>Works</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/ti99_4">Link</a></td>
     <td></td>
   </tr>
   <tr>
     <td>TRS80</td>
+    <td></td>
     <td>Works</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/trs80l2">Link</a></td>
     <td>I couldn't find many things that worked in it (MESS issue). :(</td>
