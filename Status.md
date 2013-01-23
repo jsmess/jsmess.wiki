@@ -76,12 +76,12 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
     <td>Channel F</td>
     <td>Works</td>
     <td>Works</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>85%</td>
+    <td>100%</td>
+    <td>80%</td>
+    <td>N/A</td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/channelf/">Link</a></td>
-    <td></td>
+    <td>Opera claims that some array member called as a function is not a function, so it does not run the emulator.</td>
   </tr>
   <tr>
     <td>Colecovision</td>
