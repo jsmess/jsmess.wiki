@@ -52,14 +52,14 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>Atari 2600</td>
-    <td></td>
     <td>Works</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Works</td>
+    <td>25%</td>
+    <td>15%</td>
+    <td>7%</td>
+    <td>17%</td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/atari2600/">Link</a></td>
-    <td>Runs at about 5-10% speed.</td>
+    <td>Sound only in Firefox, which may explain its slowness.</td>
   </tr>
   <tr>
     <td>Commodore 64</td>
