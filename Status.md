@@ -85,14 +85,14 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>Colecovision</td>
-    <td>No sound</td>
-    <td>Matches MESS</td>
+    <td>Works</td>
+    <td>Works</td>
     <td>65%</td>
     <td>100%</td>
     <td>70%</td>
     <td>50%</td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/colecovision/">Link</a></td>
-    <td></td>
+    <td>Sound only works in Firefox.</td>
   </tr>
   <tr>
     <td>IBM5150</td>
