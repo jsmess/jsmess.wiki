@@ -118,7 +118,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>Commodore PET 2001</td>
-    <td></td>
+    <td>Appears to work; no sound.</td>
     <td>Does not work; displays array of green @ symbols</td>
     <td></td>
     <td></td>
