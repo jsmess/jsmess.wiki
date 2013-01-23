@@ -41,7 +41,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>Apple 2C</td>
-    <td></td>
+    <td>Works</td>
     <td>Makefile exists</td>
     <td></td>
     <td></td>
