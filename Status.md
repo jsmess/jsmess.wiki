@@ -136,7 +136,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
     <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/ti99_4">Link</a></td>
-    <td></td>
+    <td>Captures keyboard, can't get %; sound only works in Firefox. IE10 appears to be 100%.</td>
   </tr>
   <tr>
     <td>TRS80</td>
