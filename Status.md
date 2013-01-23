@@ -30,14 +30,14 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>Atari 800</td>
-    <td></td>
-    <td>Compiles</td>
+    <td>Some games work</td>
+    <td>Compiles, does not run.</td>
     <td>N/A</td>
     <td>N/A</td>
     <td>N/A</td>
     <td>N/A</td>
     <td><a href="http://nintendud.net/jsmess/a800/">Link</a></td>
-    <td>Does not run. Also, apparently two of the required BIOS files do not have a good dump available.</td>
+    <td>Apparently two of the required BIOS files do not have a good dump available. Also, going into the "Input Options (this system)" menu options crashes the emulator natively...</td>
   </tr>
   <tr>
     <td>Apple 2C</td>
