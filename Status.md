@@ -74,7 +74,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>Channel F</td>
-    <td></td>
+    <td>Works</td>
     <td>Works</td>
     <td></td>
     <td></td>
