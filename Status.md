@@ -63,7 +63,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>Commodore 64</td>
-    <td></td>
+    <td>Appears to work properly</td>
     <td>Compiles</td>
     <td></td>
     <td></td>
