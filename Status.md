@@ -81,7 +81,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
     <td>80%</td>
     <td>N/A</td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/channelf/">Link</a></td>
-    <td>Opera claims that some array member called as a function is not a function, so it does not run the emulator.</td>
+    <td>Opera claims that some array member called as a function is not a function, so it does not run the emulator. Sound only works in Firefox.</td>
   </tr>
   <tr>
     <td>Colecovision</td>
@@ -114,7 +114,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
     <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/odyssey2/">Link</a></td>
-    <td></td>
+    <td>Can't determine % since it captures the keyboard; IE appears to be 100% again, others 80% or less. Sound only in Firefox.</td>
   </tr>
   <tr>
     <td>Commodore PET 2001</td>
