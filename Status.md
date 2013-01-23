@@ -129,7 +129,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>TI-99/4</td>
-    <td></td>
+    <td>Works</td>
     <td>Works</td>
     <td>??</td>
     <td>??</td>
@@ -140,7 +140,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>TRS80</td>
-    <td></td>
+    <td>Works</td>
     <td>Works</td>
     <td></td>
     <td></td>
