@@ -96,7 +96,7 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   </tr>
   <tr>
     <td>IBM5150</td>
-    <td></td>
+    <td>Appears to work</td>
     <td>Compiles; doesn't work</td>
     <td></td>
     <td></td>
