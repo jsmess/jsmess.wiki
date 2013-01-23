@@ -31,12 +31,12 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   <tr>
     <td>Atari 800</td>
     <td>Some games work</td>
-    <td>Compiles, does not run.</td>
+    <td>Compiles, fails at runtime: Division by 0</td>
     <td>N/A</td>
     <td>N/A</td>
     <td>N/A</td>
     <td>N/A</td>
-    <td><a href="http://nintendud.net/jsmess/a800/">Link</a></td>
+    <td><a href="http://nintendud.net/jsmess/2013-01-22/a800/">Link</a></td>
     <td>Apparently two of the required BIOS files do not have a good dump available. Also, going into the "Input Options (this system)" menu options crashes the emulator natively...</td>
   </tr>
   <tr>
