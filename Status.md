@@ -147,6 +147,6 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
     <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/trs80l2">Link</a></td>
-    <td>I couldn't find many things that worked in it (MESS issue). :(</td>
+    <td>I couldn't find many things that worked in it (MESS floppy drive emulation issue). :(</td>
   </tr>
 </table>
