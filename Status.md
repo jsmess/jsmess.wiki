@@ -119,13 +119,13 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
   <tr>
     <td>Commodore PET 2001</td>
     <td>Appears to work; no sound.</td>
-    <td>Does not work; displays array of green @ symbols</td>
+    <td>Does not work</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/pet2001/">Link</a></td>
-    <td></td>
+    <td>In JSMESS, the emulator displays an array of green @ symbols</td>
   </tr>
   <tr>
     <td>TI-99/4</td>
