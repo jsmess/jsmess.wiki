@@ -109,10 +109,10 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
     <td>Odyssey 2</td>
     <td>Works</td>
     <td>Works</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>??</td>
+    <td>??</td>
+    <td>??</td>
+    <td>??</td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/odyssey2/">Link</a></td>
     <td>Can't determine % since it captures the keyboard; IE appears to be 100% again, others 80% or less. Sound only in Firefox.</td>
   </tr>
@@ -131,10 +131,10 @@ If you know of a recent web browser for Windows that uses Webkit's JavaScript en
     <td>TI-99/4</td>
     <td></td>
     <td>Works</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>??</td>
+    <td>??</td>
+    <td>??</td>
+    <td>??</td>
     <td><a href="http://nintendud.net/jsmess/2013-01-19/ti99_4">Link</a></td>
     <td>Captures keyboard, can't get %; sound only works in Firefox. IE10 appears to be 100%.</td>
   </tr>
