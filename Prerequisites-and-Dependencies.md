@@ -2,19 +2,19 @@ Prerequisites and Dependencies
 ==============================
 JSMESS is a complex project with many moving parts. This document attempts to explain all of the tools, libraries, etc. that you need installed in order to build JSMESS.
 
-[LLVM and Clang 3.1](http://llvm.org/releases/download.html#3.1)
+[LLVM and Clang 3.2](http://llvm.org/releases/download.html#3.2)
 ----------------------------------------------------------------
 Emscripten uses these to work its magic. As this is the latest version of LLVM and Clang, chances are you will need to compile it from scratch.
 
 Too lazy to read the LLVM build instructions? Make sure you have ``g++`` installed (not just ``gcc``!) and run these commands:
 
 ```
-wget http://llvm.org/releases/3.1/llvm-3.1.src.tar.gz
-wget http://llvm.org/releases/3.1/clang-3.1.src.tar.gz
-tar xf llvm-3.1.src.tar.gz
-cd llvm-3.1.src/tools
-tar xf ../../clang-3.1.src.tar.gz
-mv clang-3.1.src clang
+wget http://llvm.org/releases/3.2/llvm-3.2.src.tar.gz
+wget http://llvm.org/releases/3.2/clang-3.2.src.tar.gz
+tar xf llvm-3.2.src.tar.gz
+cd llvm-3.2.src/tools
+tar xf ../../clang-3.2.src.tar.gz
+mv clang-3.2.src clang
 cd ..
 ./configure
 make
