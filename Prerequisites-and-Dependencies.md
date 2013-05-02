@@ -57,8 +57,9 @@ MAME / MESS Dependencies
 ========================
 In order to build the buildtools, MAME / MESS requires you to have the following installed:
 
-* sdl
-* sdl_ttf
+* `sdl`
+* `sdl_ttf`
+* `libfontconfig1-dev`
 
 
 System-specific Dependencies
