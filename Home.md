@@ -3,8 +3,6 @@ Here because of Jason Scott's call for help with makefiles?  Start here:
 * [[How to write a new makefile]] (a work in progress)
 * [[How to fix keyboard mappings]] (something non-programmers can do)
 
-Development Information
------------------------
 Interested in doing even more work on this? Drop in to our IRC channel at [#jsmess@irc.efnet.org](irc://irc.efnet.org/jsmess)!
 
 * Some additional [Development Areas](wiki/Development-Areas)
