@@ -7,4 +7,18 @@ The first one has your MESS commandline in it, at the very least.  To figure thi
 
 The second one has the list of systems that the makefile will support.  Usually, this will be just one name, whatever MESS calls the system (e.g. `a800` for the Atari 800).  Some MESS code supports more than one system in the same file if they're similar, like the `a800` actually also supports the `a5200`.  Let's do just one name for now.  (See the other files in that directory for examples.)
 
-The third one is the hard part. This is the list of the files and dependencies that MESS needs to build that system.
+The third one is the hard part. This is the list of the files and dependencies that MESS needs to build that system.  Figuring this out is currently trial-and-error: you find and read the source code file (`atari.c` or whatever) for the system to find the dependencies it talks about, you root around in `mess/src/mess/mess.mak` to find the `CPU` and `DRVLIBS` and bits that support those dependencies, and then you build it and see what breaks.  (See the other files in that directory for examples.)
+
+For example:
+> so I popped open cat.c (in my case) and looked at all the #include statements which tend to refer emulated hardware systems that that code needs to include for it to work
+> compiling the native version would complain about other dependencies being missing
+> sometimes those things wouldn't have their own files, and were part of a larger file, like M680x0 or something, for M68000
+> and then once the native version started up without complaints, I started on the JS version
+
+You'll want to follow the build process from [[How to build and test JSMESS]] for each system you want to try: build the native version first, and when it works, then build the JavaScript version.
+
+There are hints that there may be an easier method: http://www.ionpool.net/arcade/mame/tiny_compile.html
+
+But we don't have a reliably easier method figured out yet.
+
+Good luck!
