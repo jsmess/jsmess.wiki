@@ -11,8 +11,11 @@ The third one is the hard part. This is the list of the files and dependencies t
 
 For example:
 > so I popped open cat.c (in my case) and looked at all the #include statements which tend to refer emulated hardware systems that that code needs to include for it to work
+
 > compiling the native version would complain about other dependencies being missing
+
 > sometimes those things wouldn't have their own files, and were part of a larger file, like M680x0 or something, for M68000
+
 > and then once the native version started up without complaints, I started on the JS version
 
 You'll want to follow the build process from [[How to build and test JSMESS]] for each system you want to try: build the native version first, and when it works, then build the JavaScript version.
