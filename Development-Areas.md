@@ -4,7 +4,7 @@ Also, be sure to drop into the IRC channel [#jsmess@irc.efnet.org](irc://irc.efn
 
 Step 1: Build a JSMESS System
 -----------------------------
-Before you do anything, you should learn how to [build JSMESS](building)! Nintendud has been hard at work to try to make this somewhat painless. If you encounter a problem, have a question, or want to complain, feel free to contact Nintendud on IRC, or you could open up an issue here on GitHub.
+Before you do anything, you should learn [[How to build and test JSMESS]]! Nintendud has been hard at work to try to make this somewhat painless. If you encounter a problem, have a question, or want to complain, feel free to contact Nintendud on IRC, or you could open up an issue here on GitHub.
 
 SDL Support in Emscripten
 -------------------------
