@@ -22,6 +22,6 @@ You'll want to follow the build process from [[How to build and test JSMESS]] fo
 
 There are hints that there may be an easier method: http://www.ionpool.net/arcade/mame/tiny_compile.html
 
-But we don't have a reliably easier method figured out yet.
+Jason Scott took that and wrote up [[Crazy Makefiles I Have known]] which goes into detail about some of his helper scripts which may assist in this process, and his experience using them.
 
 Good luck!
