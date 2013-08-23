@@ -2,7 +2,7 @@ Some quick tips I've picked up while compiling about a dozen systems in the jsme
 
 ### The Philosophy
 
-It's important to understand that JSMESS is doing something MESS doesn't specifically want to do, that is, split up the emulation function down to the single emulated platform level. The point of the MESS executable is that whatever you throw at it, it deals with it, and that the way to avoid bloated executables are to share functions as cleanly and clearly as possible, as is done in MAME. So, all the machines that use the 6502 chip, all reference the same function set that emulates the 6502. 
+It's important to understand that JSMESS is doing something MESS doesn't specifically want to do, that is, split up the emulation function down to the single emulated platform level. The point of the MESS executable is that whatever you throw at it, it deals with it, and that the way to avoid bloated executables is to share functions as cleanly and clearly as possible, as is done in MAME. So, all the machines that use the 6502 chip, all reference the same function set that emulates the 6502. 
 
 This is the ideal, anyway, and cases where the ideal is not completely followed, can be dealt with, but the system generally works. Since MESS is meant to be built as a monolith, it works out.
 
