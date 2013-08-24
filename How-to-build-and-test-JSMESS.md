@@ -8,10 +8,12 @@ Then, make sure your system has the stuff described in [[Prerequisites and Depen
 
 When that's done, test it by compiling something you know should work.  Put a `coleco.zip` in `bios` and a Coleco game in `games`, and then `make SYSTEM=colecovision NATIVE_DEBUG=1` to build it for your computer.  (You can find that zip and a game by poking at the JavaScript source for the systems we've already built.)
 
-That should give you a `messcoleco64` or something similar in `mess` that you can run using the same commandline that's in the javascript file we generate.
+That should give you a `messcolecovision64` or something similar in `mess` that you can run using the same commandline that's in the javascript file we generate.
 
-If that works, then you try the JS version with `make SYSTEM=colecovision`, and that'll put files in `build/colecovision`, I think.  In there, edit `messloader.js` to point to the game name (copy the game into build/colecovision) and, further down, to remove the .gz extension from the `messcolecovision.js.gz` file, because the Python server we're going to use to test it doesn't support gzipped content.
+If that works, then you try the JS version with `make SYSTEM=colecovision`, and that'll put files in `build/colecovision`.  Run `make SYSTEM=colecovision test` to start up a test web server.
 
-Then, run a web server to test the JS version: `python -m SimpleHTTPServer` from inside `build/colecovision` and go to `localhost:8000` and it should show up.
+While it's running, in another window, copy your game from `games` into `build/colecovision`.  Edit `build/colecovision/messloader.js` to point to the game name and, further down, remove the `.gz` extension from the `messcolecovision.js.gz` file, because the Python server we're going to use to test it doesn't support gzipped content.
+
+Then, go to `localhost:8000` and it should show up.
 
 If all of that works, _then_ you can try other things.
