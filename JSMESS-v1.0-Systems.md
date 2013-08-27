@@ -3,7 +3,7 @@ This is a list of the systems from the selection of JSMESS that are being compil
 "Done" in this case means that a working system has been proven in JSMESS. Further refinement is likely needed.
 
 <table width=100%>
-<tr><td><b>Driver Name</b><td><b>Full Name</b><td><b>Resolution</b><td><b>Program Medium</b><tr><b>Done</b>
+<tr><td><b>Driver Name</b><td><b>Full Name</b><td><b>Resolution</b><td><b>Program Medium</b><td><b>Done</b>
 <tr><td>a2600<td>Atari 2600 (NTSC)<td>176x223<td>cart<td>&radic;
 <tr><td>a400<td>Atari 400 (NTSC)<td>336x225<td>flop1
 <tr><td>a5200<td>Atari 5200<td>336x225<td>cart
