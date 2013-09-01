@@ -1,3 +1,9 @@
+> 
+> _**Hey, this page is super deprecated, now.  Good philosophy, old instructions.  See [[How to write a new makefile]] instead.**_
+> 
+
+***
+
 Some quick tips I've picked up while compiling about a dozen systems in the jsmess tree.
 
 ### The Philosophy
