@@ -1,3 +1,7 @@
+> _**Hey, this page is super deprecated, now.  See [[JSMESS v1.0 Systems]] instead.**_
+
+***
+
 This page document's JSMESS's status. What works? What doesn't? That kind of thing.
 
 System Status
