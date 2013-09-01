@@ -4,7 +4,7 @@ Also, be sure to drop into the IRC channel [#jsmess@irc.efnet.org](irc://irc.efn
 
 Step 1: Build a JSMESS System
 -----------------------------
-Before you do anything, you should learn [[How to build and test JSMESS]]! Nintendud has been hard at work to try to make this somewhat painless. If you encounter a problem, have a question, or want to complain, feel free to contact Nintendud on IRC, or you could open up an issue here on GitHub.
+Before you do anything, you should learn [[How to build and test JSMESS]]! If you encounter a problem, have a question, or want to complain, feel free to say somethingon IRC, or you could open up an issue here on GitHub.
 
 SDL Support in Emscripten
 -------------------------
@@ -16,7 +16,7 @@ It would also be cool to get the ``libsdl`` testsuite hooked up to Emscripten in
 
 Testing Other MESS Platforms
 ----------------------------
-[Add a new system as a target to our Makefile](Adding-a-New-System), and test if it works / doesn't work. Why doesn't it work? Try to address the problem in a way that minimizes changes to the MESS source.
+Follow [[How to write a new makefile]], and test if it works / doesn't work. Why doesn't it work? Try to address the problem in a way that minimizes changes to the MESS source.
 
 Make JSMESS a Module
 --------------------
@@ -30,6 +30,12 @@ This is somewhat in conjunction with the module goal above. We need a menu syste
 
 sherlock_ is working on this right now, and has set up a repository for what he has done [here](https://github.com/andre-d/TempJsMessLoader)!
 
+Improve the JSMESS loader
+-------------------------
+Also related, the JSMESS loader puts the game on the page.  Some additional wishlist items are detailed in [[JSMESS Loader Wishlist]].
+
 Benchmark JSMESS
 ----------------
 Check out where JSMESS is being bottlenecked in the various browsers, and look into ways that Emscripten could improve generating code for that case (or ways that we could improve MESS!). This would involve comparing the C++ source, LLVM bitcode source, and the code that Emscripten generates, figuring out where the source of slowness comes from, and coming up with a plan of action (or no plan of action, if it's just a heavy part of the codebase).
+
+(You should be able to enable the debugging and symbols options in the current JSMESS makefile to get a build suitable for profiling.)
