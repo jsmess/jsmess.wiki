@@ -1,3 +1,7 @@
+> _**Hey, this page is super deprecated, now.  Please don't follow it.  See [[How to write a new makefile]] instead.**_
+
+***
+
 So, you want to add a new system to JSMESS? Here's some tips.
 
 Overview
