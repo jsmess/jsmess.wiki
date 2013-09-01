@@ -6,9 +6,9 @@ Here because of Jason Scott's call for help with makefiles?  Start here:
 Interested in doing even more work on this? Drop in to our IRC channel at [#jsmess@irc.efnet.org](irc://irc.efnet.org/jsmess)!
 
 * Some additional [[Development Areas]] if you'd like to contribute more
-* When we upgrade from MESS 0.142u6, we'll need to follow [[Extracting dependencies]]
 
-Older pages:
+Other pages:
 * [Git Branch Info](wiki/git-care-and-feeding)
 * [Creating an HTML template](wiki/template-guide)
 * [Who's who](wiki/Who's-who)
+* When we upgrade from MESS 0.142u6, we'll need to follow [[Extracting dependencies]]
