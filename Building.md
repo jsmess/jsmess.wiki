@@ -1,3 +1,7 @@
+> _**Hey, this page is super deprecated, now.  Please don't follow it.  See [[How to build and test JSMESS]] instead.**_
+
+***
+
 So, you want to build JSMESS? First, make sure you check out the [Prerequisites and Dependencies](Prerequisites-and-Dependencies) page.
 
 Build Variables
