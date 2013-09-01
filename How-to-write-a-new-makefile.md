@@ -101,4 +101,4 @@ Having trouble with it failing at the same spot, or not recompiling at all? Clea
 
 Make sure the last part of that path is appropriate for whatever the platform is you're building. I actually do this between every build attempt.
 
-And then, in theory, it'll work and you'll be done.
+And then, in theory, it'll work and you'll be done.  Follow the directions in [[How to build and test JSMESS]] for the JS compilation testing instructions once your native build works.
