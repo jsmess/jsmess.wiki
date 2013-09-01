@@ -12,7 +12,7 @@ That should give you a `messcolecovision64` or something similar in `mess` that 
 
 If that works, then you try the JS version with `make SYSTEM=colecovision`, and that'll put files in `build/colecovision`.  Run `make SYSTEM=colecovision test` to start up a test web server.
 
-While it's running, in another window, copy your game from `games` into `build/colecovision`.  Edit `build/colecovision/messloader.js` to point to the game name and, further down, remove the `.gz` extension from the `messcolecovision.js.gz` file, because the Python server we're going to use to test it doesn't support gzipped content.
+While it's running, in another window, copy your game from `games` into `build/colecovision`.  Edit `build/colecovision/messloader.js` to point to the game name.
 
 Then, go to `localhost:8000` and it should show up.
 
