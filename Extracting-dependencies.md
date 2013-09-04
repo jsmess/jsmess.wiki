@@ -8,6 +8,10 @@ Rebuild this full debug build of MESS: `make TARGET=mess`.  This will give you a
 
 Change directory into `obj/sdl/mess64d` and run:
 
+    rm mangled-all-resolved.txt; \
+    rm mangled-all-unresolved.txt; \
+    rm all-resolved.txt
+    
     for a in `find . -name '*.o'`; \
     do nm --defined-only $a | cut -d ' ' -f 3- > $a.tmp; \
     cat $a.tmp | while read LINE; \
