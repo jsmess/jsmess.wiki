@@ -1,7 +1,7 @@
 Here because of Jason Scott's call for help with makefiles?  Start here:
 * [[How to build and test JSMESS]] (it'll take some time for you to get builds going successfully)
 * [[How to fix keyboard mappings]] (something non-programmers can do)
-* [[How to write a new makefile]] (nearly instantaneous)
+* [[How to write a new makefile]] (building a new system is now nearly instantaneous)
 
 Interested in doing even more work on this? Drop in to our IRC channel at [#jsmess@irc.efnet.org](irc://irc.efnet.org/jsmess)!
 
