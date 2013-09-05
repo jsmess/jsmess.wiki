@@ -1,104 +1,120 @@
-Say you want a makefile for the Tandy Color Computer, with a system name of `coco`.
+Before you start, you need a full build of MESS that matches our JSMESS version: see [[Building old MESS]].
 
-[[Adding a New System]] doesn't really tell you much, except that a new system needs three files:
-* `make/systems/coco.mak`
-* `mess/src/mess/coco.lst`
-* `mess/src/mess/coco.mak`
+First, open up `helpers/startmake.sh` and give it the path and filename to your full build of MESS.  It will need this to pull out command-line arguments.  All the other paths should be correct if you run it from within `helpers`.
 
-The first one has your MESS commandline in it, at the very least.  To figure this out, run the platform you want to build a makefile for in a full version of MESS.  This means you need one or more zip files with the BIOS/ROMs, and at least one game disk/ROM.  Whatever GUI you're using, or if you're doing it on the commandline, it's passing MESS some command-line parameters.  Write those down, put them in that file, along with the BIOS filename or names.  See the other files in that directory for examples.
+Say you want to build the Atari 400, with a MESS system name of `a400`.  Put whatever BIOS files that system needs into `bios/a400.zip`.  Then, change directories into `helpers` and run:
 
-The second one has the list of systems that the makefile will support.  Usually, this will be just one name, whatever MESS calls the system (e.g. `a800` for the Atari 800).  Some MESS code supports more than one system in the same file if they're similar, like the `a800` actually also supports the `a5200`.  Let's do just one name for now.  (See the other files in that directory for examples.)
-
-The third one used to be hard, but it's gotten a lot easier recently.  Copy `mess/src/mess/template.mak` to `mess/src/mess/coco.mak`.  That's your blank makefile template.
-
-Change directories into `helpers` and run:
-
-    ./fulldeps.sh coco
+    ./startmake.sh a400
 
 It will show its status while it churns:
 
+    Creating the a400 makefiles.
+    a400 is part of atari400, along with:
+     a400
+     a400pal
+     a800
+     a800pal
+     a1200xl
+     a600xl
+     a800xl
+     a800xlp
+     a65xe
+     a65xea
+     a130xe
+     a800xe
+     xegs
+     a5200
+    (building any of those should be very fast now)
+    Blowing out ../make/systems/a400.mak...
+    Creating the ../mess/src/mess/atari400.lst file.
+    Creating the ../mess/src/mess/atari400.mak file.
     1 dependencies...
-    Resolving 180 references...
-    24 dependencies...
-    Resolving 1467 references...
-    46 dependencies...
-    Resolving 1690 references...
-    51 dependencies...
-    Resolving 1840 references...
-    51 dependencies...
+    Resolving 113 references...
+    13 dependencies...
+    Resolving 713 references...
+    18 dependencies...
+    Resolving 705 references...
+    22 dependencies...
+    Resolving 1073 references...
+    30 dependencies...
+    Resolving 1115 references...
+    30 dependencies...
+    
+    You should check cpulist.txt for CPUS += lines for:
+    m6502
+    
+    
+    You may need to edit ../mess/src/mess/atari400.mak
+    to add 'CPUS +=' lines, or to set up layout files.
+    See the JSMESS wiki for more instructions.
 
-And then it will give you its best guess of what to include in your makefile:
+Now, it's important to know that MESS bundles lots of similar systems into single sets of code.  So the `a400` system is actually part of the `atari400` code, along with those 13 other systems.  You'll get a JSMESS-specific makefile for the `a400`, but a shared MESS `atari400` makefile.  You'll compile that shared file once, and then building the other 13 systems will be nearly instantaneous.
 
-    $(EMUOBJ)/cpu/hd6309/6309dasm.o
-    $(EMUOBJ)/cpu/hd6309/hd6309.o
-    $(EMUOBJ)/cpu/m6809/6809dasm.o
-    $(EMUOBJ)/cpu/m6809/m6809.o
-    $(EMUOBJ)/machine/6821pia.o
-    $(EMUOBJ)/machine/msm6242.o
-    $(EMUOBJ)/machine/ram.o
-    $(EMUOBJ)/machine/wd17xx.o
-    $(EMUOBJ)/sound/ay8910.o
-    $(EMUOBJ)/sound/dac.o
-    $(EMUOBJ)/sound/wave.o
-    $(OBJ)/lib/formats/ap_dsk35.o
-    $(OBJ)/lib/formats/basicdsk.o
-    $(OBJ)/lib/formats/cassimg.o
-    $(OBJ)/lib/formats/coco_cas.o
-    $(OBJ)/lib/formats/coco_dsk.o
-    $(OBJ)/lib/formats/cqm_dsk.o
-    $(OBJ)/lib/formats/d88_dsk.o
-    $(OBJ)/lib/formats/dsk_dsk.o
-    $(OBJ)/lib/formats/fdi_dsk.o
-    $(OBJ)/lib/formats/flopimg.o
-    $(OBJ)/lib/formats/imageutl.o
-    $(OBJ)/lib/formats/imd_dsk.o
-    $(OBJ)/lib/formats/ioprocs.o
-    $(OBJ)/lib/formats/td0_dsk.o
-    $(OBJ)/lib/formats/wavfile.o
-    $(MESS_DEVICES)/appldriv.o
-    $(MESS_DEVICES)/coco_232.o
-    $(MESS_DEVICES)/coco_fdc.o
-    $(MESS_DEVICES)/coco_pak.o
-    $(MESS_DEVICES)/coco_vhd.o
-    $(MESS_DEVICES)/cococart.o
-    $(MESS_DEVICES)/orch90.o
-    $(MESS_DEVICES)/sonydriv.o
-    $(MESS_DRIVERS)/coco.o
-    $(MESS_FORMATS)/cocopak.o
-    $(MESS_MACHINE)/6551.o
-    $(MESS_MACHINE)/6883sam.o
-    $(MESS_MACHINE)/coco.o
-    $(MESS_MACHINE)/ds1315.o
-    $(MESS_MACHINE)/serial.o
-    $(MESS_VIDEO)/coco.o
-    $(MESS_VIDEO)/coco3.o
-    $(MESS_VIDEO)/coco6847.o
+Those makefiles it created for you are:
+* `make/systems/a400.mak`: the system-specific JSMESS makefile, specifying cart/disk parameters, screen size, etc.
+* `mess/src/mess/atari400.lst`: the shared list of MESS systems the code also supports (14 total in this case)
+* `mess/src/mess/atari400.mak`: the shared MESS makefile for those 14 systems
 
-Put all of that in your DRVLIBS section, following the format `DRVLIBS +=` and then whatever that path was, one for each line.
+That last one, `atari400.mak` is the only one you should need to tweak.
 
-Now, the CPU and sound systems require makefile variables to trigger everything they need. See the `$(EMUOBJ)/cpu` paths? Search `helpers/cpulist.txt` for those two chips and you'll find you need to add:
+It also told you to "check `cpulist.txt`" for `CPUS +=` lines.  Search `helpers/cpulist.txt` and you'll find:
 
-    CPUS += HD6309
-    CPUS += M6809
+    # CPUS +=M6502        # Mostek 6502 and its many derivatives
 
-See the `$(EMUOBJ)/sound` paths? Search `helpers/soundlist.txt` and you'll find matches:
+Open up `mess/src/mess/atari400.mak` and add it under the `# CPUS +=` section.  (Don't forget to uncomment any lines you add.)
 
-    SOUNDS += AY8910
+Now, try compiling it, native first:
 
-That's it, try compiling it, native first:
+    cd ..
+    make SYSTEM=a400 NATIVE_DEBUG=1
 
-    make SYSTEM=coco NATIVE_DEBUG=1
+In theory, it'll work, and create `mess/messa40064` which you can run and test.
 
-It'll crash out, complaining about `coco3.lh`. `.lh` files are layout files. They're included via makefile dependencies. Search `mess/src/mess/mess.mak` for `coco3.lh` and you'll find:
+Then, build the JS version:
 
-    $(MESS_DRIVERS)/coco.o:         $(MESS_LAYOUT)/coco3.lh
+    make SYSTEM=a400
 
-Add that in, just as it is, above your DRVLIBS stack, and recompile.
+That will put files in `build/atari400/a400`, which you can test per the instructions at the end of [[How to build and test JSMESS]].
 
-Having trouble with it failing at the same spot, or not recompiling at all? Clean out your make attempt:
+If you then go back into helpers and run e.g. `./startmake.sh xegs` it will complete almost instantly, noting that `atari400.mak` already exists.
 
-    make clean; rm -rf mess/obj/sdl/messcoco64/
+And then if you go back into the root jsmess directory and do `make SYSTEM=xegs NATIVE_DEBUG=1` it will also complete also instantly, as will `make SYSTEM=xegs` to build the JS version.
 
-Make sure the last part of that path is appropriate for whatever the platform is you're building. I actually do this between every build attempt.
+## Hey, something broke
 
-And then, in theory, it'll work and you'll be done.  Follow the directions in [[How to build and test JSMESS]] for the JS compilation testing instructions once your native build works.
+Four obvious things can break.
+
+### My NATIVE_DEBUG=1 build didn't build
+
+It probably did, the JSMESS makefile just fails out at the end for some reason the first time through, and then barfs a couple JS compilation commands out.  You should have a `mess/messsystem64` file, e.g. messa40064, or messcat64, etc.
+
+### Layout files
+
+If you crash out, complaining about `something.lh`: `.lh` files are layout files.  They're included via makefile dependencies.  Search `mess/src/mess/mess.mak` for `something.lh` and you'll find:
+
+    $(MESS_DRIVERS)/something.o:         $(MESS_LAYOUT)/something.lh
+
+Add that in, just as it is, above your `DRVLIBS` stack, and recompile.
+
+### Missing a build tool
+
+If you crash out with an error like,
+
+    make[1]: *** No rule to make target 'jsmess/mess/obj/sdl/nativemame64/build/m68kmake',
+    needed by 'obj/sdl/messcat/emu/cpu/m68000/m68kops.c'.  Stop.
+
+it's because JSMESS' makefiles are a little broken.
+
+Whatever system you're compiling needs a special program to help it along, and JSMESS isn't compiling that when it's supposed to, so you have to do it by hand.  Something like:
+
+    clang -o mess/obj/sdl/nativemame64/build/m68kmake mess/src/emu/cpu/m68000/m68kmake.c
+
+The first parameter is the destination (the "target") in the error, the second parameter is the source file; you'll have to look in the directory specified in the "needed by" part of the message to figure out what it is.
+
+### I did what you said but it's throwing the same error
+
+Having trouble with it failing at the same spot, or not recompiling at all?  Clean out your make attempt:
+
+    make clean; rm -rf mess/obj/sdl/messa40064/
+
+Make sure the last part of that path is appropriate for whatever the platform is you're building.  I actually do this between every build attempt.
