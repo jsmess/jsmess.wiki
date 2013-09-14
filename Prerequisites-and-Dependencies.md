@@ -23,11 +23,10 @@ sudo make install
 
 [Node.js](http://nodejs.org)
 ----------------------------
-You can usually install this from your platform's package repository, e.g.:
+Follow the official instructions for installing the latest version of NodeJS.  Emscripten expects a recent version of node, and you might have problems with old versions.  Keep your node up to date to match your emscripten releases.
 
-```
-sudo apt-get install nodejs
-```
+https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
+
 
 Emscripten
 ----------
@@ -44,6 +43,8 @@ cd third_party/emscripten
 ./emcc
 ```
 Run ``emcc`` one more time to ensure that it is working correctly. If it complains, edit ``~/.emscripten`` to point to your LLVM installation and Emscripten directory.
+
+Note that we pin to a particular, tested build of emscripten, rather than just follow master.  It's necessary to occasionally update emscripten and test it against a bunch of systems so we don't get too far out of date.
 
 Java
 ----
