@@ -1,6 +1,6 @@
 Here because of Jason Scott's call for help with makefiles?  We don't really need help with that any more, but we still need help!
 
-* If you are good with **makefiles**, ours are kind of broken in places!  See issues #8, #18, #19, and #20 for examples.
+* If you are good with **makefiles**, ours are kind of broken in places!  See issues [#8](https://github.com/jsmess/jsmess/issues/8), [#18](https://github.com/jsmess/jsmess/issues/18), [#19](https://github.com/jsmess/jsmess/issues/19), and [#20](https://github.com/jsmess/jsmess/issues/20) for examples.
 * If you are good with **running and using MESS**, not as a programmer, just as a regular user, we could really use some new keyboard mappings!  See [[How to fix keyboard mappings]].
 * To get up and running, follow [[How to build and test JSMESS]].
 * To get your favorite old system compiling, follow [[How to write a new makefile]].
