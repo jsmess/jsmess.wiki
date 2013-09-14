@@ -1,11 +1,12 @@
-Here because of Jason Scott's call for help with makefiles?  We don't really need help with that any more, but we still need help!  Start here:
-* [[How to build and test JSMESS]] (it'll take some time for you to get builds going successfully)
-* [[How to fix keyboard mappings]] (something non-programmers can do)
-* [[How to write a new makefile]] (building your favorite old system is now nearly instantaneous)
+Here because of Jason Scott's call for help with makefiles?  We don't really need help with that any more, but we still need help!
+
+* If you are good with *makefiles*, ours are kind of broken in places!  See issues #8, #18, #19, and #20 for examples.
+* If you are good with running and using *MESS*, not as a programmer, just as a regular user, we could really use some new keyboard mappings!  See [[How to fix keyboard mappings]].
+* To get up and running, follow [[How to build and test JSMESS]].
+* To get your favorite old system compiling, follow [[How to write a new makefile]].
+* There are some additional [[Development Areas]] if you'd like to contribute more on the JavaScript side.
 
 Interested in doing even more work on this? Drop in to our IRC channel at [#jsmess@irc.efnet.org](irc://irc.efnet.org/jsmess)!
-
-* Some additional [[Development Areas]] if you'd like to contribute more
 
 Other pages:
 * [Git Branch Info](wiki/git-care-and-feeding)
