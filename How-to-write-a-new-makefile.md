@@ -84,7 +84,7 @@ And then if you go back into the root jsmess directory and do `make SYSTEM=xegs 
 
 Six obvious things can break.
 
-### I get a "TOTAL_MEMORY" error when I run it
+### I get a "TOTAL_MEMORY" error when I run it in my browser
 
 This is the amount of memory the _original MESS code_ needs to run, not how much memory the emulated system uses or has. On some systems, it's more than the 16MB default. This number goes in `make/system/systemname.mak`, as one of the `EMCC_FLAGS`, and it needs to be a power of two, e.g.
 
