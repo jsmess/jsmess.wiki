@@ -82,7 +82,31 @@ And then if you go back into the root jsmess directory and do `make SYSTEM=xegs 
 
 ## Hey, something broke
 
-Four obvious things can break.
+Six obvious things can break.
+
+### I get a "TOTAL_MEMORY" error when I run it
+
+This is the amount of memory the _original MESS code_ needs to run, not how much memory the emulated system uses or has. On some systems, it's more than the 16MB default. This number goes in `make/system/systemname.mak`, as one of the `EMCC_FLAGS`, and it needs to be a power of two, e.g.
+
+    EMCC_FLAGS += -s TOTAL_MEMORY=33554432
+
+for 32MB.  Cheat sheet: 64MB is 67108864, 128MB is 134217728, 256MB is 315621376.  Don't just blindly increase the number! Increase it incrementally, as it affects the memory requirements of the JS, which means it affects who can actually load that page.
+
+### I get compilation errors that mention the relooper, or compiler.js
+
+This generally means the emscripten compiler ran out of memory. MESS is big!
+
+If the error is like, `RangeError: Maximum call stack size exceeded`, NodeJS itself could be out of memory. You can increase that by editing your `~/.emscripten` file, and changing `NODE_JS` to something like:
+
+    NODE_JS = [os.path.expanduser(os.getenv('NODE') or '/usr/bin/node'), '--stack_size=24576', '--max-old-space-size=4096']
+
+If your NodeJS install is a recent version, you don't need to recompile it or anything; that will just work.
+
+If the error mentions `Pointer_stringify` or `Assertion failed: OutputBuffer + Indenter` or otherwise talks about the relooper or `compiler.js`, try increasing how much space the relooper has to work with, with `RELOOPER_BUFFER_SIZE`. This number goes in `make/system/systemname.mak`, as one of the `EMCC_FLAGS`. It does **not** have to be a power of two.
+
+    EMCC_FLAGS += -s RELOOPER_BUFFER_SIZE=33554432
+
+for 32MB.  Cheat sheet: 64MB is 67108864, 96MB is 100663296, 128MB is 134217728, 256MB is 315621376.  Don't just blindly increase the number!  Increase it incrementally, as it affects the memory requirements of the compilation.
 
 ### My NATIVE_DEBUG=1 build didn't build
 
