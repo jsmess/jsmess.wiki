@@ -6,6 +6,5 @@
 <tr><td>Igal Alkon</td><td>alkavan</td><td>alkavan</td><td></td></tr>
 <tr><td></td><td>azakai|2</td><td></td><td>emscripten dev</td></tr>
 <tr><td>John Vilk</td><td>Nintendud</td><td>jvilk</td><td>The Dude</td></tr>
-
+<tr><td>Drew Wallner</td><td>khyron</td><td>trackofalljades</td><td>UX scutmonkey</td></tr>
 </table>
-
