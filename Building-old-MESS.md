@@ -1,4 +1,4 @@
-Some of the new helper scripts require a full build of MESS, and you can't really build full MESS from JSMESS right now, so you need to download and build our particular version of MESS separately if you want true compatibility testing.
+Some of the new helper scripts require a full build of MESS, and you can't really build full MESS from JSMESS right now (issue [#20](https://github.com/jsmess/jsmess/issues/20)), so you need to download and build our particular version of MESS separately if you want true compatibility testing.
 
 The version of MESS which JSMESS uses is pretty old: 0.142u6, from June 19, 2011.  Yeah, over two years out of date, now.
 
