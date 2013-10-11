@@ -16,4 +16,4 @@ While it's running, in another window, copy your game from `games` into `build/c
 
 Then, go to `localhost:8000` and it should show up.
 
-If all of that works, _then_ you can try other things.
+If all of that works, _then_ you can try other things.  See the [GitHub JSMESS wiki home](https://github.com/jsmess/jsmess/wiki) for more.
