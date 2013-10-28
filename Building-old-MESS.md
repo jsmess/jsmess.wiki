@@ -2,7 +2,7 @@ Some of the new helper scripts require a full build of MESS, and you can't reall
 
 The version of MESS which JSMESS uses is pretty old: 0.142u6, from June 19, 2011.  Yeah, over two years out of date, now.
 
-This version of MESS is from before MESS and MAME started working from the same codebase, so if you root around the MESS checkins for the MAME 0.142u6 tag, and then find the next checkin because of a goof, you end up at this URL: http://git.redump.net/mess/commit/?id=26e8c6295ee8a8b86b40d8e2c174d1181742062e
+devesine used this commit, a few days after the MAME 0.142u6 tag, as the original basis for JSMESS: http://git.redump.net/mess/commit/?id=577f2b3ae0043dbd77273f1bd269ff1cc3305b0f
 
 Download MESS from there and put it somewhere.
 
