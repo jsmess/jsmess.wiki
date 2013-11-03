@@ -14,10 +14,12 @@ Drop in to our IRC channel at [#jsmess@irc.efnet.org](irc://irc.efnet.org/jsmess
 
 ## I'd like to build and deploy a JSMESS system myself
 
-Okay!  Right now, you can load up and deploy the same version of JSMESS ("1.0" aka 0.142) we launched on the demo site and the IA HSC.  You'll need to be pretty technically savvy: "git" and "llvm" shouldn't be alien words.  (If they are, you might be better linking to the demos on [our beta site](http://jsmess.textfiles.com), or holding out a bit.)
+Okay!  Right now, you can load up and deploy the same version of JSMESS ("1.0" aka 0.142) we launched on the demo site and the IA HSC.  You'll need to be pretty technically savvy: "git" and "Content-Encoding" shouldn't be alien terms.  (If they are, you might be better linking to the demos on [our beta site](http://jsmess.textfiles.com), or holding out a bit.)
 
 * To get up and running with JSMESS 0.142, follow [[How to build and test JSMESS 0.142]].
 * Then, to get your favorite old system compiling, follow [[How to write a new 0.142 makefile]].
+
+Once you have a system compiling, you'll have HTML and a `messloader.js` loader suitable for testing, but not really for deployment.  You'll want to have `messloader.js` use the `.js.gz` version of the JSMESS code, for example, and that means setting your web server up to properly deploy gzipped content.  Feel free to stop by IRC, but 0.142 isn't in a state where you can non-technically roll out your own builds.
 
 ***
 
