@@ -1,5 +1,5 @@
 > 
-> _**Hey, this page is super deprecated, now.  Good philosophy, old instructions.  See [[How to write a new makefile]] instead.**_
+> _**Hey, this page is super deprecated, now.  Good philosophy, old instructions.  See [[How to write a new 0.142 makefile]] instead.**_
 > 
 
 ***
