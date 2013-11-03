@@ -2,7 +2,9 @@ First, you need basic competency with building software on Linux.  `git` and `ma
 
 JSMESS lives at http://github.com/jsmess/jsmess.  Stop by and get the `git` clone URL from the text box at the bottom of the right column of the page.
 
-Locally, do `git clone` whatever that URL was.
+Locally, do `git clone` whatever that URL was.  Switch to the 0.142 release tag by typing:
+
+`git checkout tags/0.142`
 
 Then, make sure your system has the stuff described in [[Prerequisites and Dependencies]].
 
