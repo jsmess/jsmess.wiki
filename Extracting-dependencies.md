@@ -2,7 +2,7 @@ When you upgrade to a new version of MESS, this is how to regenerate the depende
 
 Make sure `nm` is available on your system.  It's like `objdump`, but different.  Thanks to [luser](https://github.com/luser) for all his help.
 
-Given a full version of MESS 0.142u6 building properly as described in [[Building old MESS]], in the makefile, uncomment `DEBUG = 1` and `SYMBOLS = 1`.
+Given a full version of MESS 0.142u6 building properly as described in [[Building MESS 0.142]], in the makefile, uncomment `DEBUG = 1` and `SYMBOLS = 1`.
 
 Rebuild this full debug build of MESS: `make TARGET=mess`.  This will give you a new `mess64d` executable, and a new cache of object files in `obj/sdl/mess64d`.
 
