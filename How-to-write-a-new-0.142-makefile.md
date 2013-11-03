@@ -1,4 +1,4 @@
-Before you start, you need a full build of MESS that matches our JSMESS version: see [[Building old MESS]].
+Before you start, you need a full build of MESS that matches our JSMESS version: see [[Building MESS 0.142]].
 
 First, open up `helpers/startmake.sh` and give it the path and filename to your full build of MESS.  It will need this to pull out command-line arguments.  All the other paths should be correct if you run it from within `helpers`.
 
