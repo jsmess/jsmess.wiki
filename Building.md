@@ -1,4 +1,4 @@
-> _**Hey, this page is super deprecated, now.  Please don't follow it.  See [[How to build and test JSMESS]] instead.**_
+> _**Hey, this page is super deprecated, now.  Please don't follow it.  See [[How to build and test JSMESS 0.142]] instead.**_
 
 ***
 
