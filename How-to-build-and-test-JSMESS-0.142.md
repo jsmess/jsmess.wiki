@@ -6,7 +6,7 @@ Locally, do `git clone` whatever that URL was.  Switch to the 0.142 release tag 
 
 `git checkout tags/0.142`
 
-Then, make sure your system has the stuff described in [[Prerequisites and Dependencies]].
+Then, make sure your system has the stuff described in [[Prerequisites and Dependencies for 0.142]].
 
 When that's done, test it by compiling something you know should work.  Put a `coleco.zip` in `bios` and a Coleco game in `games`, and then `make SYSTEM=colecovision NATIVE_DEBUG=1` to build it for your computer.  (You can find that zip and a game by poking at the JavaScript source for the systems we've already built.)
 
