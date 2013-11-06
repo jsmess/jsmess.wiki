@@ -15,12 +15,12 @@ Copy and paste the empty row in this table to add your results.
 <table>
 <thead>
 <tr>
-<td>Name</td><td>Platform</td><td>Browser</td><td>Kraken 1.1</td><td>SunSpider 1.0.2</td><td>Octane v1</td><td>0.142 Smurfs</td><td>0.151 Smurfs</td>
+<td>Name</td><td>Platform</td><td>Browser</td><td>Kraken 1.1</td><td>SunSpider 1.0.2</td><td>Octane 2.0</td><td>0.142 Smurfs</td><td>0.151 Smurfs</td>
 </tr>
 </thead>
 <tbody>
 
-<tr> <td>Vitorio</td> <td>Mac OS X 10.8.5</td> <td>Chrome 30.0.1599.101</td> <td>1469.8ms +/- 1.7%</td> <td>157.2ms +/- 0.7%</td> <td>20934</td> <td>~100%</td> <td>~50%</td> </tr>
+<tr> <td>Vitorio</td> <td>Mac OS X 10.8.5</td> <td>Chrome 30.0.1599.101</td> <td>1469.8ms +/- 1.7%</td> <td>157.2ms +/- 0.7%</td> <td>20169</td> <td>~100%</td> <td>~50%</td> </tr>
 
 
 <!-- Copy and paste this empty row for yours
