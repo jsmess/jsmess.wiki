@@ -1,7 +1,7 @@
 Hi! Thanks for your interest in JSMESS!
 
 We recently saw the success of [our beta site demos](http://jsmess.textfiles.com/demos.html) and the [Internet Archive Historical Software Collection](https://archive.org/details/historicalsoftware) launch, and now we're working on a few new things:
-* **Updating JSMESS to a more recent version of MESS.**  We launched with a two-year old version of MESS; this will mean better and faster emulation for many systems.
+* **Updating JSMESS to a more recent version of MESS.**  We launched with a two-year old version of MESS; this will mean better and faster emulation for many systems. _We're coming along nicely with this._
 * **Improving sound support.**  This will mean some tweaking of both MESS and emscripten, most likely
 * **Improving keyboard, keyboard mapping, and device support.**  This will mean virtual keyboards in some cases, keymap files in others (see [[How to fix keyboard mappings]] if you'd like to help with that), and supporting things like save states, disk swaps, or uploaded disk images.
 * **Supporting better "normal" uses.**  Right now, you have to be pretty technically savvy to get a custom system deployed on your own web site; it should be as easy as a YouTube video embed.
