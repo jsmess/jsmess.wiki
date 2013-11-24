@@ -28,5 +28,5 @@ Once you have a system compiling, you'll have HTML and a `messloader.js` loader 
   * [[Development Areas]]
   * [Git Branch Info](wiki/git-care-and-feeding)
   * [Creating an HTML template](wiki/template-guide)
-  * [[Extracting dependencies]]
+  * [[Extracting dependencies in 0.142]]
 * [Who's who](wiki/Who's-who)
