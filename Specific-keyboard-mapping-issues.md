@@ -8,6 +8,7 @@ Tried using the MC-1000 emulation — http://jsmess.textfiles.com/messloader.htm
 And in both I had keyboard mapping issues.
 
 MC-1000's keyboard is this: ![http://www.ricbit.com/mundobizarro/brmc1000.1.png](http://www.ricbit.com/mundobizarro/brmc1000.1.png)
+(Note, there's one mistake in this image. `SHIFT`+`S` gives "STEP", not "STOP".)
 
 Some mappings (as defined in the MESS MC-1000 device source code) didn't work at all:
 
