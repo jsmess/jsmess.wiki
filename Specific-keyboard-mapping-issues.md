@@ -103,3 +103,10 @@ Some mappings worked in unexpected locations:
   </tr>
 </table>
 
+------
+
+Additional info on MC-1000 keyboard and its emulation in MESS:
+* MC-1000 has no lowercase characters. So the combinations `SHIFT`+letter were used to fast-type some of the BASIC commands.
+* `RETURN` = Enter/Return. `RUBOUT` = Backspace. `SHIFT`+`RESET` resets the MC-1000 (not currently implemented in the emulation).
+* `↑` is an ordinary character, and it is used in BASIC as the exponentiation operator. It was used in an old version of ASCII where today we have the `^` caracter.
+* The emulation has a menu "Keyboard Mode" with two options: "Emulated" and "Natural". In "Emulated" mode we have a one-to-one mapping between PC and MC-1000 keys. `=` is used for `@`, `[` is used for `↑`, `SHIFT`+`2` gives `"`, `SHIFT`+`;` gives `+`. In "Natural" mode, you type observing the PC keyboard labels, and that is translated to the corresponding key combinations in MC-1000 keyboard. You type `SHIFT`+`2` to get `@` (it is translated to a MC-1000 `@` key press without `SHIFT`), you type `=` to get `=` (it is translated to a MC-1000 `-` key press with `SHIFT`) and so on.
