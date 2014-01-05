@@ -111,3 +111,11 @@ Additional info on MC-1000 keyboard and its emulation in MESS:
 * `RETURN` = Enter/Return. `RUBOUT` = Backspace. `SHIFT`+`RESET` resets the MC-1000 (not currently implemented in the emulation) (`RESET` alone does nothing).
 * `↑` is an ordinary character, and it is used in BASIC as the exponentiation operator. It was used in an old version of ASCII where today we have the `^` caracter.
 * The emulation has a menu "Keyboard Mode" with two options: "Emulated" and "Natural". In "Emulated" mode we have a one-to-one mapping between PC and MC-1000 keys. `=` is used for `@`, `[` is used for `↑`, `SHIFT`+`2` gives `"`, `SHIFT`+`;` gives `+`. In "Natural" mode, you type observing the PC keyboard labels, and that is translated to the corresponding key combinations in MC-1000 keyboard. You type `SHIFT`+`2` to get `@` (it is translated to a MC-1000 `@` key press without `SHIFT`), you type `=` to get `=` (it is translated to a MC-1000 `-` key press with `SHIFT`) and so on.
+
+------
+
+> ensjo: "natural" mode is good for ordinary typing. the "emulated" may be required for some programs, where the position of the keys is meaningful.
+> 
+> vito: so it sounds like natural mode, maybe an on-screen button for SHIFT+RESET, and either on-screen buttons or defining the special BASIC shortcuts and showing an illustration for them, would be a reasonable way to go
+> 
+> ensjo: it seems so. but if one uses a tablet or similar device without keyboard, the "emulated" mode, showing a full (touchable) image of the original keyboard, seems fitter.
