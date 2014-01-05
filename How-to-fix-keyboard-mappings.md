@@ -9,3 +9,7 @@ You don't have to be a programmer to do this!  All you need is a full version of
 In your full version of MESS, load up that system and the game, go into the MESS UI, and set up the input mappings to only basic keyboard inputs: letters, numbers, punctuation, control, alt/meta, command/windows, etc.  Function keys don't always work reliably.  Make sure the game or application or system is usable, and write up some instructions explaining the mappings and your decisions.
 
 Then, uh, stop by IRC I guess, because we don't have any place to put these right now.
+
+--------
+
+* [Specific keyboard mapping issues] (https://github.com/jsmess/jsmess/wiki/Specific-keyboard-mapping-issues)
