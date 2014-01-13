@@ -1,3 +1,6 @@
+> _**Hey, this page is super deprecated, now.  Please don't follow it.  See [[How to build and test JSMESS 0.151]] instead.**_
+
+***
 When you upgrade to a new version of MESS, this is how to regenerate the dependency cross-reference text files in the `helpers` folder.
 
 Make sure `nm` is available on your system.  It's like `objdump`, but different.  Thanks to [luser](https://github.com/luser) for all his help.
