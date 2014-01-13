@@ -1,6 +1,6 @@
 JSMESS is now synched to the post-0.151 builds of MESS.  Like emscripten, the MAME GitHub mirror is a submodule of JSMESS, and can be updated independently.
 
-JSMESS requires all the normal emscripten prerequisites, as well as `nm`.  [See the "LLVM and Clang 3.2" and "Node.js" sections here](https://github.com/jsmess/jsmess/wiki/Prerequisites-and-Dependencies-for-0.142) if you haven't successfully compiled JSMESS before.  `nm` can be found in the `binutils` package in Debian/Ubuntu.
+JSMESS requires all the normal emscripten prerequisites, as well as `nm`.  See [[Prerequisites and Dependencies for 0.151]] if you haven't successfully compiled JSMESS before.  `nm` can be found in the `binutils` package in Debian/Ubuntu.
 
 To build and test JSMESS, you will run the commands below to:
 * Clone JSMESS (~100MB)
