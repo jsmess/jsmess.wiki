@@ -46,6 +46,14 @@ Then, go to `localhost:8000` and it should show up.  Report successes and failur
 
 ***
 
+## For better performance
+
+The bleeding edge version of emscripten often has bugfixes, and improved speed, and improved audio support.  (But, there's a chance it will break JSMESS completely.)  See the instructions below to update emscripten to `incoming`.
+
+Updated versions of MESS can break more seriously: systems could break, compatibility or speed could get worse as emulations get rewritten, etc.  You'll generally only want to update if there's something mentioned in the changelogs that you're specifically interested in.
+
+***
+
 If you need to update MAME to the latest code, you can:
 
 ```
