@@ -37,10 +37,10 @@ Finally:
 
 ```
 cd ..
-make SYSTEM=PLATFORM test
+make SYSTEM=PLATFORM GAME=FILENAME test
 ```
 
-where `PLATFORM` is the name of the system.  While it's running, in another window, copy your game from `games` into `build/PARENT/CHILD`, as appropriate.  Edit `build/PARENT/CHILD/messloader.js` to point to the game name.
+where `PLATFORM` is the name of the system, and `FILENAME` is the filename of the game to test with (game files go in `games`).
 
 Then, go to `localhost:8000` and it should show up.  Report successes and failures in IRC, please.
 
