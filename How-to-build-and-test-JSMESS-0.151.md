@@ -4,7 +4,7 @@ JSMESS requires all the normal emscripten prerequisites, as well as `nm`.  See [
 
 To build and test JSMESS, you will run the commands below to:
 * Clone JSMESS (~100MB)
-* Download emscripten and MAME (~100MB and ~300MB, pinned to [this last JSMESS-related emscripten bugfix](https://github.com/kripken/emscripten/tree/814083f84a250a69ce66cf16ca38d0d7d425eee2) and [this recent MESS version we finally got working](https://github.com/startaq/mame/tree/9ab93dedec570abc22e640434eb6e81912f8854f))
+* Download emscripten and MAME (~100MB and ~300MB, usually pinned to versions of each known to work)
 * Compile MESS and generate necessary helper files (can take tens of minutes)
 * For the platform(s) you are going to test, copy BIOS and game files into the `bios` and `games` directories (you can find [MESS 0.151 BIOS ROM files on archive.org](https://archive.org/details/MESS-0.151.BIOS.ROMs), games are elsewhere)
 * Generate a set of platform makefiles
