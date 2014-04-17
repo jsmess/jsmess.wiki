@@ -5,19 +5,35 @@ Like emscripten, the MAME GitHub mirror is a submodule of JSMESS, and can be upd
 JSMESS requires all the normal emscripten prerequisites, as well as `nm`.  See [[Prerequisites and Dependencies for 0.151]] if you haven't successfully compiled JSMESS before.  `nm` can be found in the `binutils` package in Debian/Ubuntu. 
 
 To build and test JSMESS, you will run the commands below to:
+
 * Clone JSMESS (~100MB)
 * Download emscripten and MAME (~100MB and ~300MB, usually pinned to versions of each known to work)
-* Emscripten now uses a fastcomp engine and as of April 2014 needs additional steps to work with CLANG. These steps are enumerated here: https://github.com/kripken/emscripten/wiki/LLVM-Backend
-* Compile MESS and generate necessary helper files (can take tens of minutes)
+* Emscripten now uses a fastcomp engine and as of April 2014 needs additional steps to work with CLANG. These steps below come from this document: https://github.com/kripken/emscripten/wiki/LLVM-Backend
+* Compile MESS and generate necessary helper files.
 * For the platform(s) you are going to test, copy BIOS and game files into the `bios` and `games` directories (you can find [MESS BIOS ROM files on archive.org](https://archive.org/details/MESS-0.151.BIOS.ROMs), games are elsewhere)
 * Generate a set of platform makefiles
 * Build that platform
 * Test that platform
 
+Time: Most of these processes are fast, but the compilation of CLANG and MAME will take tens of minutes. Ultimately, these fastcomp steps will not be necessary once CLANG updates.
+
 ```
 git clone https://github.com/jsmess/jsmess.git
 cd jsmess
 git submodule update --init --recursive
+cd third_party
+git clone https://github.com/kripken/emscripten-fastcomp
+cd emscripten-fastcomp
+git checkout incoming
+cd tools
+git clone https://github.com/kripken/emscripten-fastcomp-clang clang
+cd clang
+git checkout incoming
+cd ../..
+mkdir build
+cd build
+../configure --enable-optimized --disable-assertions --enable-targets=host,js
+make
 ./third_party/emscripten/emcc
 cd helpers
 ./genhelpers.sh
