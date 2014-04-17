@@ -1,4 +1,4 @@
-JSMESS is now synched to the post-0.151 builds of MESS.  Like emscripten, the MAME GitHub mirror is a submodule of JSMESS, and can be updated independently.
+JSMESS is now synched to the post-0.153 builds of MESS.  Like emscripten, the MAME GitHub mirror is a submodule of JSMESS, and can be updated independently.
 
 JSMESS requires all the normal emscripten prerequisites, as well as `nm`.  See [[Prerequisites and Dependencies for 0.151]] if you haven't successfully compiled JSMESS before.  `nm` can be found in the `binutils` package in Debian/Ubuntu.
 
@@ -6,7 +6,7 @@ To build and test JSMESS, you will run the commands below to:
 * Clone JSMESS (~100MB)
 * Download emscripten and MAME (~100MB and ~300MB, usually pinned to versions of each known to work)
 * Compile MESS and generate necessary helper files (can take tens of minutes)
-* For the platform(s) you are going to test, copy BIOS and game files into the `bios` and `games` directories (you can find [MESS 0.151 BIOS ROM files on archive.org](https://archive.org/details/MESS-0.151.BIOS.ROMs), games are elsewhere)
+* For the platform(s) you are going to test, copy BIOS and game files into the `bios` and `games` directories (you can find [MESS BIOS ROM files on archive.org](https://archive.org/details/MESS-0.151.BIOS.ROMs), games are elsewhere)
 * Generate a set of platform makefiles
 * Build that platform
 * Test that platform
