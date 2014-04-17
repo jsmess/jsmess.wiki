@@ -1,3 +1,5 @@
+**THIS ENTRY IS NOW DEPRECATED - WE NOW BUILD WITH 0.153.**
+
 JSMESS is now synched to the post-0.151 builds of MESS.  Like emscripten, the MAME GitHub mirror is a submodule of JSMESS, and can be updated independently.
 
 JSMESS requires all the normal emscripten prerequisites, as well as `nm`.  See [[Prerequisites and Dependencies for 0.151]] if you haven't successfully compiled JSMESS before.  `nm` can be found in the `binutils` package in Debian/Ubuntu.
