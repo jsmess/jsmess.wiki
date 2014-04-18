@@ -22,6 +22,7 @@ Drop in to our IRC channel at [#jsmess@irc.efnet.org](irc://irc.efnet.org/jsmess
 Okay!  JSMESS now tracks the latest versions of MESS (current version is 0.153).  You'll need to be pretty technically savvy: "git" and "Content-Encoding" shouldn't be alien terms.  (If they are, you might be better linking to the demos on [our beta site](http://jsmess.textfiles.com), or holding out a bit.)
 
 * To get up and running with JSMESS, follow [[How to build and test JSMESS 0.153]].
+* After it's up, be sure to always be [[Keeping-Up-With-The-Joneses]]
 
 Once you have a system compiling, you'll have HTML and a `messloader.js` loader suitable for testing, but not really for deployment.  You'll want to have `messloader.js` use the `.js.gz` version of the JSMESS code, for example, and that means setting your web server up to properly deploy gzipped content.  Feel free to stop by IRC, but JSMESS isn't in a state where you can non-technically roll out your own builds.
 
