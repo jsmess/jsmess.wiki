@@ -66,7 +66,7 @@ make SYSTEM=PLATFORM GAME=FILENAME test
 
 where `PLATFORM` is the name of the system, and `FILENAME` is the filename of the game to test with (game files go in `games`).
 
-Then, go to `localhost:8000` and it should show up.  Report successes and failures in IRC, please.
+Then, browse the resulting build directory to try it out. Report successes and failures in IRC, please.
 
 ***
 
