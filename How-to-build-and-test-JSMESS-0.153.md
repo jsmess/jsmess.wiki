@@ -33,9 +33,14 @@ cd ../..
 mkdir build
 cd build
 ../configure --enable-optimized --disable-assertions --enable-targets=host,js
-make
-./third_party/emscripten/emcc
-cd helpers
+make -j 4
+../../emscripten/emcc
+```
+
+Because you made a very unusual LLVM setup doing this, you then need to go into the ~/.emscripten file and edit the LLVM_ROOT variable to wherever jsmess/third_party/emscripten-fastcomp/build/Release/bin/ is. Then, continue.
+
+```
+cd ../../../helpers/
 ./genhelpers.sh
 ```
 
@@ -44,7 +49,7 @@ This will kick off a full MESS build and generate necessary helper files.  You *
 Copy your BIOS files into `bios` and your game files into `games`.  Then:
 
 ```
-cd helpers
+
 ./startmake.sh PLATFORM
 ```
 
