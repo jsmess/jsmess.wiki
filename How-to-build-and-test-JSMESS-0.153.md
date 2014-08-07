@@ -8,7 +8,7 @@ To build and test JSMESS, you will run the commands below to:
 
 * Clone JSMESS (~100MB)
 * Download emscripten and MAME (~100MB and ~300MB, usually pinned to versions of each known to work)
-* Emscripten now uses a fastcomp engine and as of April 2014 needs additional steps to work with CLANG. These steps below come from this document: https://github.com/kripken/emscripten/wiki/LLVM-Backend
+* Emscripten now uses a fastcomp engine and as of April 2014 needs additional steps to work with CLANG. These steps below come from this document: http://kripken.github.io/emscripten-site/docs/contributing/LLVM-Backend.html
 * Compile MESS and generate necessary helper files.
 * For the platform(s) you are going to test, copy BIOS and game files into the `bios` and `games` directories (you can find [MESS BIOS ROM files on archive.org](https://archive.org/details/MESS-0.151.BIOS.ROMs), games are elsewhere)
 * Generate a set of platform makefiles
