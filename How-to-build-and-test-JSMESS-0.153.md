@@ -17,6 +17,8 @@ To build and test JSMESS, you will run the commands below to:
 
 Time: Most of these processes are fast, but the compilation of CLANG and MAME will take tens of minutes. Ultimately, these fastcomp steps will not be necessary once CLANG updates.
 
+RAM: A recent attempt to compile JSMESS on a 2GB RAM VM failed. Consider having at least 4GB RAM available.
+
 ```
 git clone https://github.com/jsmess/jsmess.git
 cd jsmess
@@ -46,10 +48,16 @@ cd ../../../helpers/
 
 This will kick off a full MESS build and generate necessary helper files.  You **do** have to run the helper scripts from inside the `helpers` directory.
 
-Copy your BIOS files into `bios` and your game files into `games`.  Then:
+If you also intend to compile MAME systems, you will also need to do:
 
 ```
+cd ../mamehelpers/
+./genhelpers.sh
+```
 
+Copy your BIOS files into `bios` and your game files into `games`.  Then, from either `helpers` (for MESS systems) or `mamehelpers` (for MAME systems):
+
+```
 ./startmake.sh PLATFORM
 ```
 
