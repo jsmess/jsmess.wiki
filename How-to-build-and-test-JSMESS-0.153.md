@@ -65,7 +65,7 @@ where `PLATFORM` is the name of the system you want to make.  It needs to be a v
 
 This will generate files suitable for creating a JSMESS version, but you can also use them as normal MESS tiny.mak files, and go into `third_party/mame` and run `make TARGET=mess SUBTARGET=PLATFORM` (again, replacing `PLATFORM` with the system name) to build a native, tiny MESS version for that platform.
 
-Finally:
+Finally (for MESS systems):
 
 ```
 cd ..
@@ -75,3 +75,5 @@ make SYSTEM=PLATFORM GAME=FILENAME test
 where `PLATFORM` is the name of the system, and `FILENAME` is the filename of the game to test with (game files go in `games`).
 
 Then, browse the resulting build directory to try it out. Report successes and failures in IRC, please.
+
+Some MESS systems, and all MAME systems, do not require pre-loading a game to test with, as their BIOS contains all their software.  In those cases, leave out the `GAME=FILENAME` part.
