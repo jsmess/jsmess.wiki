@@ -23,7 +23,9 @@ RAM: A recent attempt to compile JSMESS on a 2GB RAM VM failed. Consider having 
 git clone https://github.com/jsmess/jsmess.git
 cd jsmess
 git submodule update --init --recursive
-cd third_party
+cd third_party/emscripten
+git checkout incoming
+cd ..
 git clone https://github.com/kripken/emscripten-fastcomp
 cd emscripten-fastcomp
 git checkout incoming
