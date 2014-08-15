@@ -2,7 +2,7 @@ JSMESS is now synched to the post-0.153 builds of MESS.
 
 Like emscripten, the MAME GitHub mirror is a submodule of JSMESS, and can be updated independently. 
 
-JSMESS requires all the normal emscripten prerequisites, as well as `nm`.  See [[Prerequisites and Dependencies for 0.151]] if you haven't successfully compiled JSMESS before.  `nm` can be found in the `binutils` package in Debian/Ubuntu. 
+JSMESS requires all the normal emscripten prerequisites (Python 2.7.3+, [Node.js 0.8+](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager), Java if you want to run the Closure compiler), as well as `nm`.  `nm` can be found in the `binutils` package in Debian/Ubuntu.
 
 To build and test JSMESS, you will run the commands below to:
 
@@ -39,7 +39,7 @@ make -j 4
 ../../emscripten/emcc
 ```
 
-Because you made a very unusual LLVM setup doing this, you then need to go into the ~/.emscripten file and edit the LLVM_ROOT variable to wherever jsmess/third_party/emscripten-fastcomp/build/Release/bin/ is. Then, continue.
+Because you made a very unusual LLVM setup doing this, you then need to go into the `~/.emscripten` file and edit the `LLVM_ROOT` variable to wherever `jsmess/third_party/emscripten-fastcomp/build/Release/bin/` is. Then, continue.
 
 ```
 cd ../../../helpers/
