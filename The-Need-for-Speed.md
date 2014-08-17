@@ -13,6 +13,8 @@ This is an attempt to begin to understand where speed can be gained. Since JSMES
 
 * **JSMESS spends a lot of time in usleep().** This is in reflection to synchronizing frame drawing while letting the Browser breathe. (A better explanation of this is forthcoming.) Coming up with a method for using this downtime more efficiently will cause notable increase in speed.
 
-* **WebGL and audio optimizations may improve performance.** [Issue #45](https://github.com/jsmess/jsmess/issues/45) details the differences between MESS' native audio formats and Web Audio's.  Changing MESS may or may not improve Web Audio performance, but we won't know until someone digs into it and/or tries it.  [Issue #73](https://github.com/jsmess/jsmess/issues/73) is the same, for WebGL rendering v. the 2D canvas rendering currently used.
+* **WebGL and audio optimizations may improve performance.**
+  * [Issue #45](https://github.com/jsmess/jsmess/issues/45) details the differences between MESS' native audio formats and Web Audio's.  Changing MESS may or may not improve Web Audio performance, but we won't know until someone digs into it and/or tries it.
+  * [Issue #73](https://github.com/jsmess/jsmess/issues/73) is the same, for WebGL rendering v. the 2D canvas rendering currently used.
 
 More to be added.
