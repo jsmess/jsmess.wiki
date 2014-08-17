@@ -6,7 +6,6 @@ This is an attempt to begin to understand where speed can be gained. Since JSMES
 
 * **JSMESS runs in a single core.** It's not likely to be changed, between the way Javascript and most browsers work. So unless something changes externally, JSMESS is only as fast as one core of a machine.
   * MESS/MAME has a basic multithreading option, [disabled by default](http://mamedev.emulab.it/haze/2013/10/05/mame-and-mt-multithread-public-service-announcement/).  If it was made more robust, it could be the basis for having the main JSMESS emulation done in a Web Worker, with the final blit handled separately.
-  * Having Web Workers handle BIOS and game file downloads and decompression might improve load times.
   * Web Workers might also be a solution for efficiently running multiple instances of JSMESS on a single page/site.
 
 * **JSMESS has some really really huge switch statements in it.** There's possible speed to be gained by dealing with the massive switch inside the JSMESS program. A programmer has come forward to look into a solution where this switch statement could be modified to run faster in browsers>
