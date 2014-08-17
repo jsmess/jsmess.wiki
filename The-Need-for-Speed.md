@@ -9,10 +9,10 @@ This is an attempt to begin to understand where speed can be gained. Since JSMES
   * Web Workers might also be a solution for efficiently running multiple instances of JSMESS on a single page/site.
 
 * **JSMESS has some really really huge switch statements in it.** There's possible speed to be gained by dealing with the massive switch inside the JSMESS program. A programmer has come forward to look into a solution where this switch statement could be modified to run faster in browsers>
-  * Issue #74 is an example of one solution for a different project; perhaps those learnings could apply to JSMESS.
+  * [Issue #74](https://github.com/jsmess/jsmess/issues/74) is an example of one solution for a different project; perhaps those learnings could apply to JSMESS.
 
 * **JSMESS spends a lot of time in usleep().** This is in reflection to synchronizing frame drawing while letting the Browser breathe. (A better explanation of this is forthcoming.) Coming up with a method for using this downtime more efficiently will cause notable increase in speed.
 
-* **WebGL and audio optimizations may improve performance.* Issue #45 details the differences between MESS' native audio formats and Web Audio's.  Changing MESS may or may not improve Web Audio performance, but we won't know until someone digs into it and/or tries it.  Issue #73 is the same, for WebGL rendering v. the 2D canvas rendering currently used.
+* **WebGL and audio optimizations may improve performance.* [Issue #45](https://github.com/jsmess/jsmess/issues/45) details the differences between MESS' native audio formats and Web Audio's.  Changing MESS may or may not improve Web Audio performance, but we won't know until someone digs into it and/or tries it.  [Issue #73](https://github.com/jsmess/jsmess/issues/73) is the same, for WebGL rendering v. the 2D canvas rendering currently used.
 
 More to be added.
