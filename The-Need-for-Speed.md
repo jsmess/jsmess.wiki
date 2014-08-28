@@ -21,6 +21,6 @@ This is an attempt to begin to understand where speed can be gained. Since JSMES
 
 * **JSMESS runs in a single core.** It's not likely to be changed, between the way Javascript and most browsers work. So unless something changes externally, JSMESS is only as fast as one core of a machine.
   * MESS/MAME has a basic multithreading option, [disabled by default](http://mamedev.emulab.it/haze/2013/10/05/mame-and-mt-multithread-public-service-announcement/), which can for example do the final blit in a separate thread from the rest of the emulation.  However due to the [limitations of JavaScript and Emscripten](https://kripken.github.io/emscripten-site/docs/coding/CodeGuidelinesAndLimitations.html) it is not possible to compile this functionality to JavaScript at present.  (Web Workers do not have shared state which is necessary to emulate C++ threads.)  It may be possible to rewrite this functionality using Web Workers.
-  * Web Workers might also be a solution for efficiently running multiple instances of JSMESS on a single page/site.  Work has begun on this, and is being documented here https://github.com/jsmess/jsmess/issues/101
+  * Web Workers might also be a solution for efficiently running multiple instances of JSMESS on a single page/site.  Work has begun on this, and is being documented in [Issue #101]
 
 More to be added.
